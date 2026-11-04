@@ -28,6 +28,5 @@ I build for the open web and make short videos about the futures imagined in old
 
 - 💼 [LinkedIn](https://linkedin.com/in/kirenia)
 - 🎙️ [my website](https://githugs.lol)
-- 💖 [everything else](https://kire.omg.lol)
 
 · ˚ ✧ . ✦ ˚ · ✧ · ˚ . ✦ · ✧ ˚ · . ✦ ˚ ·
