@@ -10,7 +10,7 @@ I build web apps and the APIs behind them, mostly in React, TypeScript, and Node
 
 - 🛠️ Modernizing infrastructure at [East Idaho News](https://eastidahonews.com)
 - 💖 Blogging about what I'm learning and building at [githugs.lol](https://githugs.lol)
-- 🎙️ Hosting [A (slightly) Better Tomorrow](https://aslightlybetterpod.com), an independent podcast about futures worth wanting
+- 🎙️ Hosting [A (slightly) Better Tomorrow](https://aslightlybetterpod.com), an independent podcast about better futures and the people building them.
 
 ### Stack
 
