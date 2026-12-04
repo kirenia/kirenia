@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=74DCFB&vCenter=true&width=460&lines=full-stack+developer;accessibility+nerd+(WCAG+2.1+AA);building+for+the+open+web;React,+TypeScript+and+Node)](https://kirenia.me)
 
-I build web apps and the APIs behind them, mostly in React, TypeScript, and Node, with accessibility baked in from the start. I spent two years modernizing infrastructure for Idaho National Laboratory, I'm doing the same at East Idaho News now, and I like owning a project from the first conversation to production. I'm (finally) finishing my BS in Web Development at Full Sail University in summer 2027, and I'm hoping to keep going at ASU's College of Global Futures.
+I build web apps and the APIs behind them, and I make accessibility a priority. I'm modernizing infrastructure at East Idaho News, and before that I did the same for Idaho National Laboratory, across programs from energy security to nuclear research.
 
 ### Right now
 
