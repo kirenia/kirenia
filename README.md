@@ -2,22 +2,21 @@
 
 ## Hola, I'm Kire 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=74DCFB&vCenter=true&width=460&lines=full-stack+developer;accessibility+nerd+(WCAG+2.1+AA);building+for+the+open+web;futures+from+old+sci-fi+books)](https://kirenia.me)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=74DCFB&vCenter=true&width=460&lines=full-stack+developer;accessibility+nerd+(WCAG+2.1+AA);building+for+the+open+web;React,+TypeScript+and+Node)](https://kirenia.me)
 
-I build for the open web and make short videos about the futures imagined in old sci-fi books. I almost didn’t go back to finish my dev degree, but I want to finish what I started, and I’m hoping to keep going at ASU’s School for the Future of Innovation in Society.
+I build web apps and the APIs behind them, mostly in React, TypeScript, and Node, with accessibility baked in from the start. I spent two years modernizing infrastructure for Idaho National Laboratory, I'm doing the same at East Idaho News now, and I like owning a project from the first conversation to production. I'm (finally) finishing my BS in Web Development at Full Sail University in summer 2027, and I'm hoping to keep going at ASU's College of Global Futures.
 
 ### Right now
 
 - 🛠️ Modernizing infrastructure at [East Idaho News](https://eastidahonews.com)
-- ✍️ Blogging about what I'm learning and building at [githugs.lol](https://githugs.lol)
+- 💖 Blogging about what I'm learning and building at [githugs.lol](https://githugs.lol)
 - 🎙️ Hosting [A (slightly) Better Tomorrow](https://aslightlybetterpod.com), an independent podcast about futures worth wanting
-- 🎓 Finishing my BS in Web Development
 
 ### Stack
 
 [![My stack](https://skillicons.dev/icons?i=ts,js,react,nodejs,express,mongodb,php,wordpress,html,css,cloudflare,git,postman,jira&perline=14)](https://kirenia.me)
 
-## Accessibility first. WCAG 2.1 AA on everything I ship.
+**ACCESSIBILITY FIRST** WCAG 2.1 AA on everything I ship.
 
 ### Connect
 
