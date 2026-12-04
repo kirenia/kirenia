@@ -4,13 +4,13 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=74DCFB&vCenter=true&width=460&lines=full-stack+developer;accessibility+nerd+(WCAG+2.1+AA);building+for+the+open+web;React,+TypeScript+and+Node)](https://kirenia.me)
 
-I build web apps and the APIs behind them, and I make accessibility a priority. I'm modernizing infrastructure at East Idaho News, and before that I did the same for Idaho National Laboratory, across programs from energy security to nuclear research.
+I build web apps and the APIs behind them, and I make accessibility a priority. I'm modernizing infrastructure at East Idaho News, and before that I did the same for Idaho National Laboratory across programs from energy security to nuclear research.
 
 ### Right now
 
-- 🛠️ Modernizing infrastructure at [East Idaho News](https://eastidahonews.com)
 - 💖 Blogging about what I'm learning and building at [githugs.lol](https://githugs.lol)
 - 🎙️ Hosting [A (slightly) Better Tomorrow](https://aslightlybetterpod.com), an independent podcast about better futures and the people building them.
+- 🎓 Back in school to finish my BS in Web Development
 
 ### Stack
 
