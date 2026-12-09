@@ -14,7 +14,7 @@ I build web apps and the APIs behind them, and I make accessibility a priority. 
 
 ### Stack
 
-[![My stack](https://skillicons.dev/icons?i=ts,js,react,nodejs,express,mongodb,php,wordpress,html,css,cloudflare,git,postman,jira&perline=14)](https://kirenia.me)
+[![My stack](https://skillicons.dev/icons?i=ts,js,react,vite,nodejs,express,ruby,php,mongodb,mysql,sqlite,wordpress,html,css,figma,cloudflare,vercel,aws,heroku,docker,git,github,npm,vscode,atom,pycharm,postman,raspberrypi,arduino&perline=10)](https://kirenia.me)
 
 **ACCESSIBILITY FIRST** WCAG 2.1 AA on everything I ship.
 
