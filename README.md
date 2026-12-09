@@ -2,7 +2,7 @@
 
 ## Hola, I'm Kire 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=74DCFB&vCenter=true&width=460&lines=full-stack+developer;accessibility+nerd+(WCAG+2.1+AA);building+for+the+open+web;React,+TypeScript+and+Node)](https://kirenia.me)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=74DCFB&vCenter=true&width=460&lines=full-stack+developer;accessibility+expert+(WCAG+2.1+AA);independent+podcaster;sci-fi+book+club+host;coffee+enthusiast;cyberpunk+nerd)](https://kirenia.me)
 
 I build web apps and the APIs behind them, and I make accessibility a priority. I'm modernizing infrastructure at East Idaho News, and before that I did the same for Idaho National Laboratory across programs from energy security to nuclear research.
 
