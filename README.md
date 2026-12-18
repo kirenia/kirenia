@@ -20,12 +20,7 @@ I build web apps and the APIs behind them, and I make accessibility a priority. 
 
 ### Connect
 
-[![kirenia.me](https://img.shields.io/badge/kirenia.me-fb7474?style=for-the-badge&logo=googlechrome&logoColor=282a36)](https://kirenia.me)
-[![Blog](https://img.shields.io/badge/githugs.lol-fbcb74?style=for-the-badge&logo=hashnode&logoColor=282a36)](https://githugs.lol)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-a8fb74?style=for-the-badge&logo=linkedin&logoColor=282a36)](https://linkedin.com/in/kirenia)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-74fbc3?style=for-the-badge&logo=stackoverflow&logoColor=282a36)](https://stackoverflow.com/users/14019627/kirenia)
 [![CodePen](https://img.shields.io/badge/CodePen-74b1fb?style=for-the-badge&logo=codepen&logoColor=282a36)](https://codepen.io/kirenia)
 [![Bluesky](https://img.shields.io/badge/Bluesky-ba74fb?style=for-the-badge&logo=bluesky&logoColor=282a36)](https://bsky.app/profile/githugs.lol)
-[![Podcast](https://img.shields.io/badge/Podcast-fb74e5?style=for-the-badge&logo=applepodcasts&logoColor=282a36)](https://aslightlybetterpod.com)
 
 · ˚ ✧ . ✦ ˚ · ✧ · ˚ . ✦ · ✧ ˚ · . ✦ ˚ ·
