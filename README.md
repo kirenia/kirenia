@@ -2,25 +2,33 @@
 
 ## Hola, I'm Kire 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=74DCFB&vCenter=true&width=460&lines=full-stack+developer;accessibility+expert+(WCAG+2.1+AA);independent+podcaster;sci-fi+book+club+host;coffee+enthusiast;cyberpunk+nerd)](https://kirethe.dev)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=CD9AFC&vCenter=true&width=460&lines=Software+Engineer;Better+Known+as+GitHugs;Accessibility+First+%28WCAG+2.1+AA%29;Independent+Podcaster;Sci-Fi+Book+Club+Host;Cyberpunk+Nerd)](https://kirethe.dev)
 
-I build web apps and the APIs behind them, and I make accessibility a priority. I'm modernizing infrastructure at East Idaho News, and before that I did the same for Idaho National Laboratory across programs from energy security to nuclear research.
+I'm better known as GitHugs online. I'm a software engineer building tools to make life easier and a little cooler. By day I'm modernizing infrastructure at East Idaho News, and before that I did the same for Idaho National Laboratory across programs from energy security to nuclear research.
+
+### What I'm building
+
+- 🔎 [GitHugs Search](https://githugs.xyz), a small search engine you can run yourself
+- ⛏️ Dig, a search engine for kids that I'm getting ready for schools
+- 🎨 [GitHugs theme](https://githugs.dev), one palette for Chrome, Firefox, VS Code, and Jellyfin
+- 💖 [Support this work](https://ko-fi.com/githugs) to keep search free
 
 ### Right now
 
-- 💖 Blogging about what I'm learning and building at [blog.githugs.dev](https://blog.githugs.dev)
-- 🎙️ Hosting [A (slightly) Better Tomorrow](https://aslightlybetterpod.com), an independent podcast about better futures and the people building them.
+- ✍️ Blogging about what I'm learning and building at [blog.githugs.dev](https://blog.githugs.dev)
+- 🎙️ Hosting [A (slightly) Better Tomorrow](https://aslightlybetterpod.com), an independent podcast about better futures and the people building them
 - 🎓 Back in school to finish my BS in Web Development
+- ♿ Shipping everything to WCAG 2.1 AA
 
 ### Stack
 
 [![My stack](https://skillicons.dev/icons?i=ts,js,react,vite,nodejs,express,python,mongodb,mysql,sqlite,wordpress,html,css,figma,cloudflare,aws,docker,git,github,raspberrypi&perline=10)](https://kirethe.dev)
 
-**ACCESSIBILITY FIRST** WCAG 2.1 AA on everything I ship.
-
 ### Connect
 
-[![CodePen](https://img.shields.io/badge/CodePen-74b1fb?style=for-the-badge&logo=codepen&logoColor=282a36)](https://codepen.io/kirenia)
-[![Bluesky](https://img.shields.io/badge/Bluesky-ba74fb?style=for-the-badge&logo=bluesky&logoColor=282a36)](https://bsky.app/profile/githugs.dev)
+[![CodePen](https://img.shields.io/badge/CodePen-6fb1ff?style=for-the-badge&logo=codepen&logoColor=0a0a0a)](https://codepen.io/kirenia)
+[![Bluesky](https://img.shields.io/badge/Bluesky-cd9afc?style=for-the-badge&logo=bluesky&logoColor=0a0a0a)](https://bsky.app/profile/githugs.dev)
+[![Patreon](https://img.shields.io/badge/Patreon-f988cd?style=for-the-badge&logo=patreon&logoColor=0a0a0a)](https://patreon.com/githugs)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-5fe0b0?style=for-the-badge&logo=kofi&logoColor=0a0a0a)](https://ko-fi.com/githugs)
 
 · ˚ ✧ . ✦ ˚ · ✧ · ˚ . ✦ · ✧ ˚ · . ✦ ˚ ·
