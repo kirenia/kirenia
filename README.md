@@ -2,22 +2,24 @@
 
 ## Hola, I'm Kire 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=CD9AFC&vCenter=true&width=460&lines=Software+Engineer;Better+Known+as+GitHugs;Accessibility+First+%28WCAG+2.1+AA%29;Independent+Podcaster;Sci-Fi+Book+Club+Host;Cyberpunk+Nerd)](https://kirethe.dev)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=CD9AFC&vCenter=true&width=460&lines=Software+Engineer;Better+Known+as+GitHugs;Accessibility+First+%28WCAG+2.1+AA%29;Independent+Podcaster;Sci-Fi+Book+Club+Host;Cyberpunk+Nerd)](https://githugs.dev)
 
-I'm better known as GitHugs online. I'm a software engineer building tools to make life easier and a little cooler. By day I'm modernizing infrastructure at East Idaho News, and before that I did the same for Idaho National Laboratory across programs from energy security to nuclear research.
+I'm better known as GitHugs online. I'm a software engineer and I make weird little tools for a better web. By day I'm modernizing infrastructure at East Idaho News, and before that I did the same for Idaho National Laboratory across programs from energy security to nuclear research.
 
 ### What I'm building
 
 - 🔎 [GitHugs Search](https://githugs.xyz), a small search engine you can run yourself
+- 🎨 [GitHugs theme](https://githugs.dev/theme/), one palette for your terminal, VS Code, browser, and Jellyfin
+- 🦾 [Is it cyberpunk?](https://isitcyberpunk.com), a mixer that tells you what genre you made
 - ⛏️ Dig, a search engine for kids that I'm getting ready for schools
-- 🎨 [GitHugs theme](https://githugs.dev), one palette for Chrome, Firefox, VS Code, and Jellyfin
-- 💖 [Support this work](https://ko-fi.com/githugs) to keep search free
+
+See it all at [githugs.dev](https://githugs.dev). If you like what I make you can [support my projects](https://ko-fi.com/githugs) 💖
 
 ### Right now
 
 - ✍️ Blogging about what I'm learning and building at [blog.githugs.dev](https://blog.githugs.dev)
-- 🎙️ Hosting [A (slightly) Better Tomorrow](https://aslightlybetterpod.com), an independent podcast about better futures and the people building them
-- 🎓 Back in school to finish my BS in Web Development
+- 🎙️ Hosting [A (slightly) Better Tomorrow](https://aslightlybetterpod.com), an independent podcast about possible futures
+- 📚 Running a [free sci-fi book club](https://www.patreon.com/githugs)
 - ♿ Shipping everything to WCAG 2.1 AA
 
 ### Stack
