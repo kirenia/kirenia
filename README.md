@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=CD9AFC&vCenter=true&width=460&lines=Software+Engineer;Better+Known+as+GitHugs;Accessibility+First+%28WCAG+2.1+AA%29;Independent+Podcaster;Sci-Fi+Book+Club+Host;Cyberpunk+Nerd)](https://githugs.dev)
 
-I'm better known as GitHugs online. I'm a software engineer and I make weird little tools for a better web. By day I'm modernizing infrastructure at East Idaho News, and before that I did the same for Idaho National Laboratory across programs from energy security to nuclear research.
+I'm better known as GitHugs online. I'm a software engineer and I make friendly tools for the open web. By day I'm modernizing infrastructure at East Idaho News, and before that I did the same for Idaho National Laboratory across programs from energy security to nuclear research.
 
 ### What I'm building
 
